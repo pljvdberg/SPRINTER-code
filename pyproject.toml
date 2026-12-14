@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=68","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="community-first-responder-dispatch"
+version="0.1.0"
+description="Simulation and tree-based selection of community first responder alerting policies"
+requires-python=">=3.10"
+dependencies=["numpy","pandas","scikit-learn","joblib","matplotlib","seaborn"]
+[tool.setuptools.packages.find]
+where=["src"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
